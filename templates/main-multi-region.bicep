@@ -4,7 +4,6 @@ param watcherRG string = 'NetworkWatcherRG'
 param location string = 'germanywestcentral'
 param location2 string ='koreacentral'
 param location3 string = 'japaneast'
-param testparam string = 'test'
 
 param bastionVnetName string = 'bastionvnet'
 param bastionVnetRange string = '172.20.0.0/16'
